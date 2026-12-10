@@ -1,0 +1,86 @@
+body {
+  margin: 0px;
+  background-color: rgb(154, 218, 154);
+}
+
+header {
+  margin: 0px;
+  background-color: rgb(136, 192, 136);
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h3 {
+  margin-left: 10px;
+}
+
+header a {
+  margin-right: 10px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+header a:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+main {
+  margin: 20px;
+}
+
+main h3 {
+  border-bottom: 2px solid #000000;
+}
+
+.extension-box {
+  border-radius: 5px;
+  border: 2px solid #000000;
+  padding: 10px;
+}
+
+.extension-box span {
+  margin: 10px;
+}
+
+.extension-box span a:hover {
+  background-color: #00000020;
+  border-radius: 10px;
+}
+
+.extension-box-section {
+  display: flex;
+  align-items: center;
+  margin: 10px;
+  justify-content: center;
+}
+
+.extension-box-section:hover {
+  background-color: #00000020;
+  border-radius: 10px;
+}
+
+.extension-box h2 {
+  border-bottom: 2px solid #000000;
+}
+
+.extension-box-section img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+
+.extension-box p {
+  margin: 10px;
+}
+
+.extensions {
+  display: flex; 
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
