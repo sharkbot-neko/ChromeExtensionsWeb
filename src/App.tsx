@@ -10,6 +10,18 @@ function App() {
 
         <span>拡張機能名をクリックすることで<br/>ダウンロードページに移動することができます。</span>
 
+        <h3>🛠️便利パッチ詰め合わせ系</h3>
+        <div className="extensions">
+          <ExtensionBox
+            name="X Patcher"
+            description={"Xをより便利にするパッチを提供しています。"}
+            icon_url="https://raw.githubusercontent.com/sharkbot-neko/XPatcher/refs/heads/main/public/icons/icon128.png"
+            supported_site_name="x.com"
+            supported_site_url="https://x.com/"
+            download_url="https://chromewebstore.google.com/detail/x-patcher/ehkebahhnblicgllempkfehkamocncje"
+           />
+        </div>
+
         <h3>👾ゲームMod</h3>
         <div className="extensions">
           <ExtensionBox
