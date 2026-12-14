@@ -14,6 +14,72 @@ header {
 
 header h3 {
   margin-left: 10px;
+  cursor: pointer;
+}
+
+footer {
+  margin: 0;
+  background-color: rgb(136, 192, 136);
+  padding: 24px 16px;
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: space-between;
+  gap: 24px; 
+}
+
+footer h3 {
+  cursor: pointer;
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.footer-title {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-menus ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-menus a {
+  display: inline-block;
+  padding: 4px 0;
+  color: inherit;
+}
+
+.footer-menus h5 {
+  border-bottom: 1px solid black;
+}
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    padding: 32px 20px;
+    gap: 28px;
+  }
+
+  .footer-title,
+  .footer-menus {
+    width: 100%;
+  }
+
+  footer h3 {
+    border-bottom: 1px solid black;
+    padding-bottom: 8px;
+  }
+
+  .footer-menus a {
+    display: block;
+    padding: 8px 0;
+  }
 }
 
 header a {
@@ -57,6 +123,7 @@ main h3 {
   align-items: center;
   margin: 10px;
   justify-content: center;
+  cursor: pointer;
 }
 
 .extension-box-section:hover {

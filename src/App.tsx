@@ -1,4 +1,5 @@
 import ExtensionBox from "./components/ExtensionBox"
+import Footer from "./components/Footer"
 import Header from "./components/Header"
 
 function App() {
@@ -48,6 +49,7 @@ function App() {
         <h3>📢ご利用の際のご注意</h3>
         <p>このサイトで紹介された拡張機能の使用は<br/>すべて「自己責任」となります。</p>
       </main>
+      <Footer />
     </>
   )
 }
