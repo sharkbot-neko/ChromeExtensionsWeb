@@ -33,6 +33,15 @@ function App() {
             supported_site_url="https://homonster810.pages.dev/"
             download_url="https://github.com/sharkbot-neko/YajuClient/releases"
            />
+
+          <ExtensionBox
+            name="野獣のサーバー接続ツール"
+            description={"とあるゲームのサーバーに参加\nするための拡張機能です。"}
+            icon_url="https://git.nuko-server.xyz/owner/HoMonsterHunter-Client/raw/branch/main/icons/icon128.png"
+            supported_site_name="homonster810.pages.dev"
+            supported_site_url="https://homonster810.pages.dev/"
+            download_url="https://git.nuko-server.xyz/owner/HoMonsterHunter-Client/releases"
+           />
         </div>
 
         <h3>❓Zip形式拡張機能を導入する方法</h3>
